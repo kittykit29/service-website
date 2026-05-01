@@ -1,0 +1,544 @@
+/* Features CSS - For Image Modal, Search, and Appointments */
+
+/* Image Modal Styles */
+.image-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    position: relative;
+    animation: slideIn 0.3s ease-out;
+}
+
+.modal-content img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.modal-info h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.modal-info p {
+    color: #666;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.close-modal {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #aaa;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-modal:hover {
+    color: #333;
+}
+
+/* Search Styles */
+.search-container {
+    position: relative;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 15px 20px;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#searchInput:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.search-results {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 20px;
+    right: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 200;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.results-header {
+    padding: 15px 20px;
+    background: #007bff;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0;
+}
+
+.search-result-item {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.search-result-item:hover {
+    background-color: #f8f9fa;
+}
+
+.search-result-item:last-child {
+    border-bottom: none;
+}
+
+.no-results {
+    color: #6c757d;
+    font-style: italic;
+    padding: 20px;
+    text-align: center;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+/* Appointments Logo */
+.appointments-logo {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #007bff;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    z-index: 100;
+}
+
+.appointments-logo:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+}
+
+.logo-icon {
+    font-size: 20px;
+    margin-bottom: 2px;
+}
+
+.appointment-count {
+    background: #dc3545;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    position: absolute;
+    top: -5px;
+    right: -5px;
+}
+
+/* Appointments Modal */
+.appointments-modal {
+    display: none;
+    position: fixed;
+    z-index: 1001;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.appointments-modal .modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 0;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 700px;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.modal-header {
+    background: #007bff;
+    color: white;
+    padding: 20px;
+    border-radius: 10px 10px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.appointments-list {
+    padding: 20px;
+}
+
+.appointment-item {
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: box-shadow 0.3s;
+}
+
+.appointment-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.appointment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.appointment-header h4 {
+    margin: 0;
+    color: #333;
+    font-size: 18px;
+}
+
+.status {
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status.confirmed {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status.cancelled {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.appointment-item p {
+    margin: 8px 0;
+    color: #666;
+}
+
+.cancel-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.cancel-btn:hover {
+    background: #c82333;
+}
+
+.no-appointments {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 40px 20px;
+}
+
+/* Appointment Button */
+.appointment-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: all 0.3s;
+    margin-top: 20px;
+    box-shadow: 0 2px 8px rgba(40, 167, 69, 0.3);
+}
+
+.appointment-btn:hover {
+    background: #218838;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.4);
+}
+
+.appointment-btn:active {
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .modal-content {
+        width: 95%;
+        margin: 10% auto;
+    }
+    
+    .appointments-logo {
+        width: 50px;
+        height: 50px;
+        top: 15px;
+        right: 15px;
+    }
+    
+    .logo-icon {
+        font-size: 16px;
+    }
+    
+    .appointment-count {
+        width: 18px;
+        height: 18px;
+        font-size: 10px;
+    }
+    
+    .search-container {
+        padding: 0 15px;
+    }
+    
+    #searchInput {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    
+    .appointment-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Professional image hover effect for all service types */
+.doctor-item img:hover,
+.doctor-profile img:hover,
+.plumber-item img:hover,
+.plumber-profile img:hover,
+.electrician-item img:hover,
+.electrician-profile img:hover,
+.driver-item img:hover,
+.driver-profile img:hover,
+.chef-item img:hover,
+.chef-profile img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+/* Highlight effect for search results */
+.highlight {
+    background-color: #ffeb3b;
+    transition: background-color 0.3s ease;
+}
+
+/* Additional styles for different service types */
+.doctor-item img,
+.doctor-profile img,
+.plumber-item img,
+.plumber-profile img,
+.electrician-item img,
+.electrician-profile img,
+.driver-item img,
+.driver-profile img,
+.chef-item img,
+.chef-profile img {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* Search container positioning for different page layouts */
+.search-container {
+    z-index: 50;
+}
+
+/* Ensure search results appear above other content */
+.search-results {
+    z-index: 200;
+}
+
+/* Modal z-index hierarchy */
+.image-modal {
+    z-index: 1000;
+}
+
+.appointments-modal {
+    z-index: 1001;
+}
+
+/* Professional info styling for modal */
+.modal-info {
+    padding: 15px 0;
+}
+
+.modal-info h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.modal-info p {
+    color: #666;
+    margin-bottom: 8px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Experience tag styling */
+.experience {
+    display: inline-block;
+    background: #e9ecef;
+    color: #495057;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
+/* Search result item styling */
+.search-result-item strong {
+    color: #007bff;
+    font-weight: 600;
+}
+
+.search-result-item:hover strong {
+    color: #0056b3;
+}
+
+/* No results styling */
+.no-results {
+    color: #6c757d;
+    font-style: italic;
+    padding: 20px;
+    text-align: center;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+/* Results header styling */
+.results-header {
+    background: #007bff;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0;
+}
+
+/* Appointment button variations for different services */
+.appointment-btn.doctor {
+    background: #007bff;
+    box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3);
+}
+
+.appointment-btn.doctor:hover {
+    background: #0056b3;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.4);
+}
+
+.appointment-btn.plumber {
+    background: #6f42c1;
+    box-shadow: 0 2px 8px rgba(111, 66, 193, 0.3);
+}
+
+.appointment-btn.plumber:hover {
+    background: #5a32a3;
+    box-shadow: 0 4px 12px rgba(111, 66, 193, 0.4);
+}
+
+.appointment-btn.electrician {
+    background: #fd7e14;
+    box-shadow: 0 2px 8px rgba(253, 126, 20, 0.3);
+}
+
+.appointment-btn.electrician:hover {
+    background: #e55a00;
+    box-shadow: 0 4px 12px rgba(253, 126, 20, 0.4);
+}
+
+.appointment-btn.taxi {
+    background: #20c997;
+    box-shadow: 0 2px 8px rgba(32, 201, 151, 0.3);
+}
+
+.appointment-btn.taxi:hover {
+    background: #1ba37e;
+    box-shadow: 0 4px 12px rgba(32, 201, 151, 0.4);
+}
+
+.appointment-btn.chef {
+    background: #e83e8c;
+    box-shadow: 0 2px 8px rgba(232, 62, 140, 0.3);
+}
+
+.appointment-btn.chef:hover {
+    background: #c73e6b;
+    box-shadow: 0 4px 12px rgba(232, 62, 140, 0.4);
+}

@@ -1,0 +1,287 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  background: #f5f9fc;
+}
+
+/* Navbar */
+header {
+  background: #000000;
+  padding: 15px 30px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  transition: box-shadow 0.25s ease;
+}
+.header-shadow {
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 10px 20px;
+  position: relative;
+}
+/* hamburger button always visible */
+.nav-toggle {
+  font-size: 24px;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.nav-toggle span { 
+  display: block; 
+  width: 24px; 
+  height: 2px; 
+  background: #fff; 
+  margin: 5px 0; 
+  transition: transform 0.3s, opacity 0.3s; 
+}
+.logo {
+  color: #eaf73f;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.logo span {
+  color: #00bcd4;
+}
+/* hide nav-links by default */
+.nav-links {
+  display: none;       /* ❌ hidden at first */
+  list-style: none;
+  flex-direction: column;
+  gap: 15px;
+  background: #222;
+  padding: 20px;
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  border-radius: 10px;
+}
+/* show nav-links only when 'open' is added */
+.nav-links.open
+ {
+  display: flex;   /* ✅ visible only after click */
+}
+
+/* style links */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav-links a:hover {
+  color: #00bcd4;
+}
+
+/* Hero Section */
+
+.hero {
+  position: relative;      /* added */
+  height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 60px;
+  overflow: hidden;        /* added, prevents video overflow */
+}
+
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  z-index: -1;      
+}
+.hero-text {
+  color: #fff;
+  background: rgba(0,0,0,0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+.hero-text h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+.btn {
+  display: inline-block;
+  background: #00bcd4;
+  color: #fff;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #a1e3eb;
+}
+
+/* About Section */
+.about {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(180deg, #0a1f5c 0%, #0b275f 100%);
+}
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #e6f2ff;
+}
+.about p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #d6e6ff;
+}
+
+/* Services Section */
+.services {
+  padding: 80px 20px;
+  text-align: center;
+}
+.services h2 {
+  font-size: 2rem;
+  color: #0b275f;
+}
+.service-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+.card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 280px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-decoration: none;
+  color: inherit;
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.card h3 {
+  margin: 15px 0 10px;
+  color: #0b275f;
+}
+.card p {
+  padding: 0 15px 20px;
+  color: #555;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.15);
+}
+
+/* Why Us */
+.why-us {
+  padding: 80px 20px;
+  background: #ffffff;
+}
+.why-us h2 { 
+  text-align: center; 
+  color: #0b275f; 
+  font-size: 2rem; 
+}
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+.why-item {
+  background: #f5f9ff;
+  border: 1px solid #e6efff;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: left;
+}
+.why-icon { font-size: 24px; }
+.why-item h3 { color: #0b275f; margin: 10px 0; }
+.why-item p { color: #4a5568; }
+
+/* Timings */
+.timings {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(180deg, #0b275f 0%, #0a1f5c 100%);
+}
+.timings h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #e6f2ff;
+}
+.timings ul {
+  list-style: none;
+}
+.timings li {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  color: #d6e6ff;
+}
+
+/* Footer */
+footer {
+  background: #1a1a1a;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-toggle { display: block; }
+  .nav-links {
+    flex-direction: column;
+    background: #111;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    padding: 20px;
+    display: none;
+    width: 100%;
+  }
+  .nav-links.open { display: flex; }
+  .service-cards {
+    flex-direction: column;
+  }
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Utilities */
+.container { max-width: 1100px; margin: 0 auto; }

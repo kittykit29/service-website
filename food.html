@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Delivery - Local Services</title>
+  <link rel="stylesheet" href="food.css">
+  <link rel="stylesheet" href="features.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Local<span>Services</span></h1>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="plumbers.html">Plumbers</a></li>
+        <li><a href="electricians.html">Electricians</a></li>
+        <li><a href="taxi.html">Taxi Drivers</a></li>
+        <li><a href="food.html" class="active">Food Delivery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Find Trusted Chefs</h2>
+      <p>Connect with experienced culinary professionals in your area</p>
+    </div>
+  </section>
+
+  <!-- Specializations Section -->
+  <section class="specializations" id="specializations">
+    <div class="container">
+      <h2>Culinary Specializations</h2>
+      
+      <div class="spec-cards">
+        <div class="spec-card">
+          <h3>International Cuisine</h3>
+          <div class="chef-list">
+            <div class="chef-item">
+              <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=150&h=150&fit=crop&crop=face" alt="Chef Marco Rossi">
+              <div class="chef-info">
+                <h4>Chef Marco Rossi</h4>
+                <p>Italian Cuisine Expert</p>
+                <span class="experience">15+ years experience</span>
+              </div>
+            </div>
+            <div class="chef-item">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Chef Hiroshi Tanaka">
+              <div class="chef-info">
+                <h4>Chef Hiroshi Tanaka</h4>
+                <p>Japanese Cuisine Specialist</p>
+                <span class="experience">12+ years experience</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="spec-card">
+          <h3>Fine Dining</h3>
+          <div class="chef-list">
+            <div class="chef-item">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=150&h=150&fit=crop&crop=face" alt="Chef Isabella Santos">
+              <div class="chef-info">
+                <h4>Chef Isabella Santos</h4>
+                <p>Fine Dining Expert</p>
+                <span class="experience">18+ years experience</span>
+              </div>
+            </div>
+            <div class="chef-item">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face" alt="Chef Alexander Chen">
+              <div class="chef-info">
+                <h4>Chef Alexander Chen</h4>
+                <p>Gourmet Specialist</p>
+                <span class="experience">14+ years experience</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="spec-card">
+          <h3>Home Cooking</h3>
+          <div class="chef-list">
+            <div class="chef-item">
+              <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=150&h=150&fit=crop&crop=face" alt="Chef Sarah Thompson">
+              <div class="chef-info">
+                <h4>Chef Sarah Thompson</h4>
+                <p>Home Cooking Expert</p>
+                <span class="experience">16+ years experience</span>
+              </div>
+            </div>
+            <div class="chef-item">
+              <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=150&h=150&fit=crop&crop=face" alt="Chef Michael Brown">
+              <div class="chef-info">
+                <h4>Chef Michael Brown</h4>
+                <p>Family Meals Specialist</p>
+                <span class="experience">20+ years experience</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="spec-card">
+          <h3>Specialty Diets</h3>
+          <div class="chef-list">
+            <div class="chef-item">
+              <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=150&h=150&fit=crop&crop=face" alt="Chef Amanda Foster">
+              <div class="chef-info">
+                <h4>Chef Amanda Foster</h4>
+                <p>Vegetarian Specialist</p>
+                <span class="experience">16+ years experience</span>
+              </div>
+            </div>
+            <div class="chef-item">
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=150&h=150&fit=crop&crop=face" alt="Chef Carlos Martinez">
+              <div class="chef-info">
+                <h4>Chef Carlos Martinez</h4>
+                <p>Gluten-Free Expert</p>
+                <span class="experience">18+ years experience</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Chef Information -->
+  <section class="detailed-chefs" id="detailed-chefs">
+    <div class="container">
+      <h2>Meet Our Chefs</h2>
+      <div class="chef-profiles">
+        <div class="chef-profile">
+          <div class="profile-image">
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=300&h=300&fit=crop&crop=face" alt="Chef Marco Rossi">
+          </div>
+          <div class="profile-details">
+            <h3>Chef Marco Rossi</h3>
+            <h4>Italian Cuisine Expert</h4>
+            <p class="qualifications">Certified Italian Chef, Culinary Institute Graduate</p>
+            <p class="description">Chef Marco Rossi is a passionate Italian chef with over 15 years of experience in authentic Italian cuisine. He specializes in traditional pasta dishes, wood-fired pizzas, and regional specialties from various Italian provinces. Marco is known for his authentic recipes, fresh ingredients, and passion for Italian culinary traditions. He creates memorable dining experiences that transport guests to Italy.</p>
+            <div class="specialties">
+              <span class="specialty-tag">Traditional Pasta</span>
+              <span class="specialty-tag">Wood-Fired Pizza</span>
+              <span class="specialty-tag">Regional Specialties</span>
+            </div>
+            <div class="contact-info">
+              <p><strong>Phone:</strong> (555) 123-4567</p>
+              <p><strong>Email:</strong> marco@italiancuisine.com</p>
+              <p><strong>Service Hours:</strong> Mon-Sat 11:00 AM - 10:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="chef-profile">
+          <div class="profile-image">
+            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=300&h=300&fit=crop&crop=face" alt="Chef Isabella Santos">
+          </div>
+          <div class="profile-details">
+            <h3>Chef Isabella Santos</h3>
+            <h4>Fine Dining Expert</h4>
+            <p class="qualifications">Master Chef, Fine Dining Specialist</p>
+            <p class="description">Chef Isabella Santos is a master of fine dining with 18+ years of experience in creating exquisite culinary experiences. She specializes in sophisticated multi-course meals, wine pairings, and elegant presentation. Isabella is known for her attention to detail, innovative techniques, and ability to create memorable dining experiences for special occasions and intimate gatherings.</p>
+            <div class="specialties">
+              <span class="specialty-tag">Multi-Course Meals</span>
+              <span class="specialty-tag">Wine Pairings</span>
+              <span class="specialty-tag">Elegant Presentation</span>
+            </div>
+            <div class="contact-info">
+              <p><strong>Phone:</strong> (555) 234-5678</p>
+              <p><strong>Email:</strong> isabella@finedining.com</p>
+              <p><strong>Service Hours:</strong> By Appointment</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="chef-profile">
+          <div class="profile-image">
+            <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=300&h=300&fit=crop&crop=face" alt="Chef Sarah Thompson">
+          </div>
+          <div class="profile-details">
+            <h3>Chef Sarah Thompson</h3>
+            <h4>Home Cooking Expert</h4>
+            <p class="qualifications">Certified Chef, Home Cooking Specialist</p>
+            <p class="description">Chef Sarah Thompson is a home cooking expert with 16 years of experience in creating delicious, comforting meals for families. She specializes in hearty home-cooked dishes, comfort food classics, and family-friendly recipes. Sarah is known for her warm personality, practical cooking tips, and ability to make every meal feel special and homemade.</p>
+            <div class="specialties">
+              <span class="specialty-tag">Comfort Food</span>
+              <span class="specialty-tag">Family Meals</span>
+              <span class="specialty-tag">Home-Style Cooking</span>
+            </div>
+            <div class="contact-info">
+              <p><strong>Phone:</strong> (555) 345-6789</p>
+              <p><strong>Email:</strong> sarah@homecooking.com</p>
+              <p><strong>Service Hours:</strong> Mon-Sat 9:00 AM - 8:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="chef-profile">
+          <div class="profile-image">
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=300&h=300&fit=crop&crop=face" alt="Chef Amanda Foster">
+          </div>
+          <div class="profile-details">
+            <h3>Chef Amanda Foster</h3>
+            <h4>Vegetarian Specialist</h4>
+            <p class="qualifications">Certified Chef, Plant-Based Cuisine Expert</p>
+            <p class="description">Chef Amanda Foster is a specialized vegetarian and plant-based cuisine expert with 16 years of experience in creating delicious meat-free dishes. She excels in creative vegetarian recipes, vegan cuisine, and healthy plant-based meals. Amanda is known for her innovative approach to vegetarian cooking, ensuring that every dish is flavorful, nutritious, and satisfying.</p>
+            <div class="specialties">
+              <span class="specialty-tag">Vegetarian Cuisine</span>
+              <span class="specialty-tag">Vegan Dishes</span>
+              <span class="specialty-tag">Plant-Based Meals</span>
+            </div>
+            <div class="contact-info">
+              <p><strong>Phone:</strong> (555) 456-7890</p>
+              <p><strong>Email:</strong> amanda@vegetariancuisine.com</p>
+              <p><strong>Service Hours:</strong> Mon-Sat 10:00 AM - 9:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="chef-profile">
+          <div class="profile-image">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&h=300&fit=crop&crop=face" alt="Chef Jennifer Davis">
+          </div>
+          <div class="profile-details">
+            <h3>Chef Jennifer Davis</h3>
+            <h4>Pastry & Dessert Expert</h4>
+            <p class="qualifications">Certified Pastry Chef, Dessert Specialist</p>
+            <p class="description">Chef Jennifer Davis is a specialized pastry and dessert expert with 14 years of experience in creating sweet masterpieces. She excels in cakes, pastries, cookies, and creative desserts. Jennifer is known for her artistic presentation, attention to detail, and ability to create both classic and innovative sweet treats that delight the senses.</p>
+            <div class="specialties">
+              <span class="specialty-tag">Custom Cakes</span>
+              <span class="specialty-tag">Artisan Pastries</span>
+              <span class="specialty-tag">Creative Desserts</span>
+            </div>
+            <div class="contact-info">
+              <p><strong>Phone:</strong> (555) 567-8901</p>
+              <p><strong>Email:</strong> jennifer@pastrychef.com</p>
+              <p><strong>Service Hours:</strong> Mon-Sat 8:00 AM - 7:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="chef-profile">
+          <div class="profile-image">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop&crop=face" alt="Chef Robert Johnson">
+          </div>
+          <div class="profile-details">
+            <h3>Chef Robert Johnson</h3>
+            <h4>BBQ & Grilling Expert</h4>
+            <p class="qualifications">Certified Chef, BBQ Specialist</p>
+            <p class="description">Chef Robert Johnson is a BBQ and grilling expert with 20 years of experience in outdoor cooking and barbecue techniques. He specializes in smoked meats, grilled specialties, and traditional barbecue dishes. Robert is known for his mastery of various grilling methods, secret rubs and sauces, and ability to create authentic barbecue experiences that bring people together.</p>
+            <div class="specialties">
+              <span class="specialty-tag">Smoked Meats</span>
+              <span class="specialty-tag">Grilled Specialties</span>
+              <span class="specialty-tag">BBQ Classics</span>
+            </div>
+            <div class="contact-info">
+              <p><strong>Phone:</strong> (555) 678-9012</p>
+              <p><strong>Email:</strong> robert@bbqexpert.com</p>
+              <p><strong>Service Hours:</strong> Mon-Sat 10:00 AM - 9:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <h2>Customer Reviews</h2>
+      
+      <div class="review-cards">
+        <div class="review-card">
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&fit=crop&crop=face" alt="Customer">
+            <div class="reviewer-info">
+              <h4>Maria Garcia</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="review-text">"Chef Marco Rossi made our anniversary dinner unforgettable! His authentic Italian pasta was incredible, and the atmosphere he created was perfect. Truly transported us to Italy!"</p>
+          <span class="chef-reviewed">- Chef Marco Rossi</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="Customer">
+            <div class="reviewer-info">
+              <h4>John Smith</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="review-text">"Chef Isabella Santos created the most elegant fine dining experience for our business dinner! Her multi-course meal was sophisticated and perfectly paired with wine. Exceptional service!"</p>
+          <span class="chef-reviewed">- Chef Isabella Santos</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Customer">
+            <div class="reviewer-info">
+              <h4>Lisa Williams</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="review-text">"Chef Sarah Thompson made our family dinner feel like home! Her comfort food classics were delicious and brought everyone together. Perfect for family gatherings!"</p>
+          <span class="chef-reviewed">- Chef Sarah Thompson</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face" alt="Customer">
+            <div class="reviewer-info">
+              <h4>Michael Brown</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="review-text">"Chef Amanda Foster is amazing with vegetarian cuisine! Her plant-based dishes are so flavorful and creative. Even non-vegetarians love her food!"</p>
+          <span class="chef-reviewed">- Chef Amanda Foster</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&h=80&fit=crop&crop=face" alt="Customer">
+            <div class="reviewer-info">
+              <h4>Jennifer Davis</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="review-text">"Chef Jennifer Davis created the most beautiful wedding cake! Her pastry skills are incredible, and the taste was even better than the stunning presentation!"</p>
+          <span class="chef-reviewed">- Chef Jennifer Davis</span>
+        </div>
+
+        <div class="review-card">
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face" alt="Customer">
+            <div class="reviewer-info">
+              <h4>Robert Johnson</h4>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+          <p class="review-text">"Chef Robert Johnson's BBQ skills are unmatched! His smoked brisket and ribs were the highlight of our backyard party. Authentic barbecue that everyone loved!"</p>
+          <span class="chef-reviewed">- Chef Robert Johnson</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>✨Connecting you with trusted chefs — wherever you are.✨</p>
+  </footer>
+
+  <script src="food.js"></script>
+</body>
+</html>
